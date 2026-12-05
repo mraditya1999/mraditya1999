@@ -5,9 +5,9 @@
 
 - 🔭 I’m currently working on <a href="https://adityayadav-dev.netlify.app" target="_blank">Portfolio</a>
 
-- 🌱 I’m currently learning **MERN**
+- 🌱 I’m currently learning **Fullstack Development**
 
-- 💬 Ask me about **React**
+- 💬 Ask me about **Java & SpringBoot**
 
 - 📫 How to reach me **ay5480620@gmail.com**
 
